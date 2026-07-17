@@ -6,7 +6,7 @@
 
 *Building scalable backend solutions for startups and growing businesses*
 
-[🌐 Portfolio](https://umairmujtaba987.github.io/portfolio) • [📫 Get in Touch](https://wa.me/923434315464)
+[🌐 Portfolio](https://umairmujtaba987.github.io/portfolio) • [📫 Get in Touch](https://wa.me/923424215464)
 
 </div>
 
