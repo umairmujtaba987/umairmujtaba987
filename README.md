@@ -6,7 +6,7 @@
 
 *Building scalable backend solutions for startups and growing businesses*
 
-[🌐 Portfolio](https://umairmujtaba987.github.io/portfolio) • [📫 Get in Touch](https://wa.me/923424215464)
+[🌐 Portfolio](https://portfolio-phi-flame-1tt6j1177z.vercel.app/) • [📫 Get in Touch](https://wa.me/923424215464)
 
 </div>
 
@@ -101,7 +101,7 @@ Check out my work on:
 
 - 🔗 **GitHub**: [@umairmujtaba987](https://github.com/umairmujtaba987)
 - 💼 **LinkedIn**: [Umair Mujtaba](https://www.linkedin.com/in/umair-mujtaba-425981181/)
-- 🌍 **Portfolio Website**: [Portfolio](https://umairmujtaba987.github.io/portfolio)
+- 🌍 **Portfolio Website**: [Portfolio](https://portfolio-phi-flame-1tt6j1177z.vercel.app/)
 
 ---
 
